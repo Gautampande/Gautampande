@@ -17,5 +17,5 @@ I work with Python, SQL, Spark, Kafka, PostgreSQL, AWS, Azure, and Docker. I am 
 
 ## Find me
 
-- [LinkedIn](https://www.linkedin.com/in/gautam-pande/))
+- [LinkedIn](https://www.linkedin.com/in/gautam-pande)
 - [VAYU](https://vayufix.com)
